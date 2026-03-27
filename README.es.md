@@ -1,6 +1,6 @@
 # Prueba de QA Farmatodo
 
-[🇬🇧 Read in English](./README.md)
+[Read in English](./README.md)
 
 Evaluación técnica de QA con Playwright + TypeScript que cubre dos suites de pruebas:
 

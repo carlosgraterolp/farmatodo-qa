@@ -1,6 +1,6 @@
 # Farmatodo QA Assessment
 
-[🇪🇸 Leer en español](./README.es.md)
+[Leer en español](./README.es.md)
 
 Playwright + TypeScript QA assessment covering two test suites:
 
