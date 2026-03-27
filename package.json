@@ -1,0 +1,19 @@
+{
+  "name": "farmatodo-qa",
+  "version": "1.0.0",
+  "description": "Playwright TypeScript QA assessment — PokéAPI integration + SauceDemo E2E",
+  "scripts": {
+    "test": "playwright test",
+    "test:api": "playwright test tests/api",
+    "test:e2e": "playwright test tests/e2e",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report",
+    "test:verbose": "VERBOSE=1 playwright test",
+    "test:debug": "DEBUG_E2E=1 playwright test tests/e2e --headed --project=e2e-chromium"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.12.0",
+    "typescript": "^5.4.5"
+  }
+}
